@@ -66,13 +66,12 @@ No big ambitions—just a simple, peaceful life.
 
 ### 📫 Contact Me
 
-- **Email:** [luciferkiller315@gmail.com](mailto:luciferkiller315@gmail.com)
+- **Email:** [shahanali.dev@gmail.com](mailto:shahanali.dev@gmail.com)
 - **WhatsApp:** [+92 326 1684315](https://wa.me/923261684315)
 - **Location:** [Burewala, Pakistan](https://maps.app.goo.gl/vPiWfSYFZXvaJpLx9)
-- **IP:** [59.103.100.77](https://whatismyipaddress.com/ip/59.103.100.77)
 
 ---
 
 <p align="center" style="color: #aaa;">
-  <em>мα∂є ву ProBoy © 2025 | All rights reserved</em>
+  <em>мα∂є ву ProBoy © 2026 | All rights reserved</em>
 </p>
